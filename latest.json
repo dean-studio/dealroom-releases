@@ -1,15 +1,15 @@
 {
-  "version": "0.2.1",
-  "notes": "v0.2.1",
-  "pub_date": "2026-12-13T01:16:22Z",
+  "version": "0.2.2",
+  "notes": "v0.2.2",
+  "pub_date": "2026-12-13T04:08:50Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNExGSElZdmo5UWt6bG9IQzkyUEdIZjFraW10Wjk0OUxuNWdPYWtYaXNhUkpIcUN1REh2Q3ZWYm9nS0pGWnpxR1BnbkVxbU9FNzhodk8wNi9JZ1U4bzhNZllnU1YxT2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTI0NTM5CWZpbGU67Ius7IKs7JetIOuUnOujuC5hcHAudGFyLmd6ClFRNklPbmxydUh3MWxteFU5cC8vMGZYMitwSmdJQXhNRHI5Lys1S3JnYXRyYmgyNmY0SHduL21wRGFxejBhOVBlYnJsMkk3bEd1Vm5aU00weVFQUkNRPT0K",
-      "url": "https://github.com/dean-studio/dealroom-releases/releases/download/v0.2.1/Dealroom.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNExGSElZdmo5UW1heTNTa3BYVSt6Smw2THJjNUkrVDZhZlVIZkd0eWMvamE3WXBYS3R3YTFLYm9zcUF6Si95VWU4RHA0NDlMVDg0R1JhVmdJN1NUQkN3bHhRWmcxT1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTMzOTg0CWZpbGU67Ius7IKs7JetIOuUnOujuC5hcHAudGFyLmd6CmhRZ216WTBqdGhMLytzRGl0L1FyMllha0ZuQ3k1bmdRbk1nZlpja0l5NWFhcFdMeEFKVW1pMFBGdUhDK3NYOU5KY3NpbnNzZ0JhMnAzZTlsVUg1OUR3PT0K",
+      "url": "https://github.com/dean-studio/dealroom-releases/releases/download/v0.2.2/Dealroom.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNExGSElZdmo5UXZ5eFlybHpYOVZlTitkNGs4OGlWZHkwQTZDR3E5YzNsRXVNc0lsMGNyRXc5dU0yYkxPdXNYNHRtSGdBOFVYbkJ6SkNxK29mR1ZPSFpiQWI4RE8xb3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTIzMzMyCWZpbGU67Ius7IKs7JetIOuUnOujuF8wLjIuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjEKdTJFMjV6cDFKZUU3V1Rnc0UzVmZLem1SRDFYRDYzcDRUZ1IzL3VDb3piTEJ6NTJqVUoyMHVSR1BJQnJFUmE2THBWZUtJSE12NlJnZU1tOWJhbG10QWc9PQo=",
-      "url": "https://github.com/dean-studio/dealroom-releases/releases/download/v0.2.1/Dealroom_0.2.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNExGSElZdmo5UXFUTCtKTXY3NWdUd0F3SWhBMXh4N3Z5WjJRZ2pIR2FGWmQ0L1V2K1J2d3RuUnRyWjcrVGFEZU1MUnFJQXByK3R1bk1aWDVlSFBpYkRyR3pISHJhTUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTM0OTE2CWZpbGU67Ius7IKs7JetIOuUnOujuF8wLjIuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjIKWkl6MTI1cTFOL29UWTk2RlYvdFdMUUwzRlpqSE1wZVVocjFPMEh3WVl1cDFuU3JYSmhiNVdJQ2lxNXJWbHl2WFBYckVZZFh4OVhtTk9JWHcxYUxkQUE9PQo=",
+      "url": "https://github.com/dean-studio/dealroom-releases/releases/download/v0.2.2/Dealroom_0.2.2_x64-setup.exe"
     }
   }
 }
