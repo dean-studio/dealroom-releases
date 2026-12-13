@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "notes": "- **AI가 더스타트업 AI 크레딧으로 바뀌었어요:** IR 분석·미팅 요약·명함 읽기 같은 AI 기능이 이제 더스타트업이 드리는 AI 크레딧(Claude Sonnet)으로 돌아요. 이 컴퓨터에 Claude Code나 Codex를 설치하거나 로그인하지 않아도 돼요.\n- **자료가 가는 길:** AI 분석을 요청한 자료의 글자만 더스타트업 서버를 거쳐 AWS(Claude Sonnet)로 가요. 서버는 내용을 저장·기록하지 않고 사용량 숫자만 남겨요. AWS에서 처리될 때 해외 리전을 거칠 수 있어요. 파일 자체·사진·녹음·평판 메모·나만 보기 메모·보안 회차 자료는 나가지 않아요.\n- **처음 한 번 안내:** 업데이트 뒤 처음 AI를 쓸 때 바뀐 점을 알려 드려요. [알겠어요]를 눌러야 첫 요청이 나가요. [AI 쓰지 않기]를 누르면 AI 크레딧을 끄고, 설정 › AI 자동 분석에서 다시 켤 수 있어요.\n- **사용량은 퍼센트로:** 설정 › AI 자동 분석 맨 위와 AI 작업함 머리에서 이번 달 크레딧을 몇 % 썼는지, 언제 다시 채워지는지 봐요. 많이 쓰면 분석 카드와 사이드바에도 알려 드려요.\n- **다 쓰면:** AI 작업은 작업함 대기에 남고 매달 1일에 다시 채워져요. 채워진 뒤 [모두 다시]를 누르면 이어서 돌아요(앱이 스스로 돌리지 않아요). 그동안 명함은 규칙으로 읽어요. 추가 구매는 준비 중이에요.\n- **화면에서 빠진 것:** Claude Code 상태·설치·로그인, 모델 고르기, Codex 안내, Claude 앱 연결 메뉴. 이미 Claude 앱에 딜룸 연결을 설치했다면 그 연결은 그대로 돌아요. 예전에 Claude Code로 돌린 작업 기록도 그대로 보여요.\n- **같은 심사함을 여러 기기에서 쓰면 모든 기기를 업데이트해 주세요.** 예전 판은 새 판이 만든 AI 작업 파일을 읽지 못해요.\n- **팀 심사함(팀 공유 1단계):** 구글 공유 드라이브 폴더를 팀 심사함으로 만들어 같은 회사 자료·미팅·코멘트를 팀이 함께 볼 수 있어요. 딜룸 서버에는 여전히 아무것도 올라가지 않고, 동기화는 구글 드라이브 프로그램이 해요.\n- **심사함 여러 개:** 사이드바 맨 위에서 개인 심사함과 팀 심사함을 바꿔 열어요. 한 번에 하나만 열리고, 서로의 자료가 섞이지 않아요.\n- **참여와 명부:** 팀 심사함을 처음 열면 이름을 적고 참여해요. 설정 › 심사함에서 구성원과 기기를 볼 수 있어요. 역할과 담당은 표시용이고, 실제 권한은 공유 드라이브에서 정해요.\n- **겹쳐 고쳐도 잃지 않게:** 둘이 같은 회사를 동시에 고치면 칸 단위로 합쳐요. 같은 칸을 다르게 고쳤을 때만 \"겹친 수정\" 카드로 두 사람에게 알려요. 밀린 값은 기록과 휴지통에 남아요.\n- **개인 회사를 팀으로 보내기:** 미리 보기에서 가는 것과 빼는 것을 확인하고 보내요. 평판 메모, 메일 숨김, 사람 카드의 나만 보는 칸은 가지 않아요. 보낸 뒤 그대로면 되돌릴 수 있어요.\n- **팀 심사함에서 꺼지는 것:** 받은함 자동 정리, 묻지 않고 바로 분석, 받은함 사진의 명함 바로 읽기, 녹음 보관 정리, 평가 회차 만들기, 평판 메모, 구글 드라이브 백업 올리기는 개인 심사함에서만 돼요. 다른 구성원이 만든 AI 작업은 내 크레딧으로 돌리지 않아요.\n- 보기 권한만 있는 구성원은 읽고 찾을 수만 있어요.\n- 개인 심사함만 쓰는 분은 사이드바의 심사함 이름 한 줄 말고는 달라지는 것이 없어요.",
+  "pub_date": "2026-12-13T00:06:25Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNExGSElZdmo5UW5LUGRaN0R4bVNQTlVvMmROZTEyYU0zTG9FL3lwbmdrS0dkclhNd0ZjUnlnTlRQRUQ4eU9yMmYrSE00dGVYaDh4VUZ0dE5pUjVKMFV0dWVhaGJzbWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk1NDIxCWZpbGU67Ius7IKs7JetIOuUnOujuC5hcHAudGFyLmd6CnFUSGMydkE1ekZmQzlSc3N4RVU4cUsxV2xZeFlqMjEyVVkxZXlQRktUaFU5WlVyNFlHRkx0QmdBTm9QNlZXeGwreHBkTCtvQU51RnlRUk5kMGxoT0NRPT0K",
+      "url": "https://github.com/dean-studio/dealroom-releases/releases/download/v0.2.0/Dealroom.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNExGSElZdmo5UWxvUlFiY1FiNGNwaWlVcFJGMGlVd1pJc1ZWcXVsdzhXMGYxdlpCQ1RyRSt0M0N4SXQ4OGhRaW9ueXFXcG85cUNpVit5YnlCY1ZiL0ZDVW5QdzBkeFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk1ODA5CWZpbGU67Ius7IKs7JetIOuUnOujuF8wLjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjAKQUorczFIWExvQU55QzF6dzZ3anBTTnpYQ004cDVxWWorS3RXS2ZhZHI1R1dITEFVaEM1ZzZFa2Y2NTg4dkZjbGpLMjZuSk5YSndzOFd4K01zdVBKRGc9PQo=",
+      "url": "https://github.com/dean-studio/dealroom-releases/releases/download/v0.2.0/Dealroom_0.2.0_x64-setup.exe"
+    }
+  }
+}
